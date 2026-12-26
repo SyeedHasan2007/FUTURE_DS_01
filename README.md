@@ -1,4 +1,5 @@
 # Online Retail — Business Sales Performance Analytics
+LocalHost - https://future-ds01-business-analytics.streamlit.app/
 
 An interactive, executive-grade Business Intelligence (BI) dashboard and data analytics pipeline built for **Future Interns Data Science & Analytics Internship — Task 1 (2026)**. Powered by **Python**, **Pandas**, **Plotly**, and **Streamlit**, every KPI, chart, and recommendation is computed directly from the cleaned `data.csv` transaction log (541,909 raw records).
 
@@ -114,34 +115,3 @@ Designed with a custom dark-navy executive BI theme (`#0F172A` background, `#1E2
 ├── data.csv                       # Original dataset (unmodified)
 └── README.md
 ```
-
----
-
-## Installation & Local Execution
-
-```bash
-# 1. Create and activate virtual environment
-python -m venv .venv
-# Windows PowerShell:
-.\.venv\Scripts\Activate.ps1
-# macOS / Linux:
-# source .venv/bin/activate
-
-# 2. Install dependencies
-pip install -r requirements.txt
-
-# 3. Run automated tests
-pytest -v
-
-# 4. Launch the Streamlit dashboard
-streamlit run app.py
-```
-
----
-
-## Streamlit Community Cloud Deployment
-
-1. Push this repository (including `app.py`, `data_cleaning.py`, `analysis.py`, `requirements.txt`, `.streamlit/config.toml`, and `data.csv` via Git / Git LFS if needed) to GitHub.
-2. Go to [share.streamlit.io](https://share.streamlit.io) and select **Create app**.
-3. Choose your repository, branch, and set **Main file path** to `app.py`.
-4. Click **Deploy** — Streamlit Community Cloud automatically reads `requirements.txt` and `.streamlit/config.toml`.
